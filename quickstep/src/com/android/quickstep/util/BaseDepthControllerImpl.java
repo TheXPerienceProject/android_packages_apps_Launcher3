@@ -93,7 +93,7 @@ public class BaseDepthControllerImpl<
     protected boolean mCrossWindowBlursEnabled;
 
     /**
-     * Ratio from 0 to 1, where 0 is fully zoomed out, and 1 is zoomed in.
+     * Ratio from 0 to 1, where 0 is fully zoomed in, and 1 is fully zoomed out.
      *
      * @see android.service.wallpaper.WallpaperService.Engine#onZoomChanged(float)
      */
