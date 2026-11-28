@@ -22,6 +22,7 @@ import android.content.pm.PackageItemInfo
 import android.content.res.Resources.NotFoundException
 import android.graphics.drawable.AdaptiveIconDrawable
 import android.graphics.drawable.Drawable
+import android.os.Build
 import android.util.Log
 import com.android.launcher3.LauncherModel
 import com.android.launcher3.dagger.ApplicationContext
@@ -67,6 +68,8 @@ constructor(
         mSystemState.withAdditionalValues(
             (appInfo.sourceDir?.hashCode() ?: 0).toString(),
             appInfo.longVersionCode.toString(),
+            Build.FINGERPRINT,
+            (appInfo.resourceDirs?.contentHashCode() ?: 0).toString(),
         )
 
     override fun loadPackageIcon(
